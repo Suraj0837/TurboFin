@@ -1,0 +1,35 @@
+# Compiled binaries
+run_fyers_validation
+run_fyers_validation.exe
+test_phase*
+test_golden_trace
+test_golden_trace.exe
+
+# Object and build files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+build/
+
+# Generated simulation outputs and logs
+results/
+logs/
+test_logs/
+*.csv
+*.log
+
+# Archives
+*.zip
+*.tar.gz
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
